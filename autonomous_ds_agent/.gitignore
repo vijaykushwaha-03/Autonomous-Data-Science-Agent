@@ -1,0 +1,91 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Project specific
+outputs/models/*.pkl
+outputs/models/*.joblib
+outputs/visualizations/*.png
+outputs/visualizations/*.jpg
+outputs/reports/*.md
+outputs/reports/*.html
+outputs/analysis_state.db
+outputs/analysis_state.db-journal
+
+# Keep README files in output directories
+!outputs/README.md
+!outputs/models/README.md
+!outputs/reports/README.md
+!outputs/visualizations/README.md
+
+# Logs
+*.log
+logs/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Data files (except sample)
+data/*.csv
+data/*.xlsx
+data/*.json
+!data/sample_*.csv
+!data/sample_*.xlsx
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+.cache/
+
+# OS
+Thumbs.db
+.DS_Store
